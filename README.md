@@ -30,5 +30,3 @@ Our agent follows a modular, robust architecture:
 - [x] Working Demo Application
 - [x] Defined Agent Architecture
 
----
-*Built for the FullStack Academy Hackathon 2026 by Mohammed Affan Sakhib.*
